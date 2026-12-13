@@ -24,6 +24,9 @@ function parseFrontmatter(raw) {
 }
 
 function amazonUrl(asinOrUrl) {
+  // [[amazon:search:キーワード|商品名]] … ASIN不明の商品はタグ付き検索リンクにする
+  const sm = String(asinOrUrl).match(/^search:(.+)$/);
+  if (sm) return `https://www.amazon.co.jp/s?k=${encodeURIComponent(sm[1].trim())}&tag=${encodeURIComponent(cfg.amazonTag)}`;
   const asin = (String(asinOrUrl).match(/(?:dp|gp\/product)\/([A-Z0-9]{10})/) || [])[1] || asinOrUrl;
   return `https://www.amazon.co.jp/dp/${encodeURIComponent(asin)}?tag=${encodeURIComponent(cfg.amazonTag)}`;
 }
