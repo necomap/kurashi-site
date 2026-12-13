@@ -16,6 +16,7 @@
 | PC保存先 | `C:\Users\emma\Documents\アフィリエイト用\kurashi-site`（GitHubと同内容のコピー） |
 | メモ置き場 | `C:\Users\emma\Documents\アフィリエイト用\紹介文vN.txt` |
 | 自動化 | Claudeのスケジュールタスク「くらし工房 毎日記事作成」毎日12:48 JST。products.csvの未処理行を1件記事化。未処理がなければ何もしない |
+| 自動化（旬） | スケジュールタスク「くらし工房 旬の話題記事」毎週火・金10:18 JST（2026-12-13開始）。季節の話題をWeb検索で調べて1本、確認なしで自動公開。ルールは `AUTOMATION_TRENDS.md`、履歴は `data/trends-log.csv` |
 
 ## ファイル
 - `data/products.csv` … 商品台帳（status,category,amazon_url,product_name,comment）。記事化済みは `done:記事スラッグ`
@@ -24,9 +25,10 @@
 - ASINが分からない商品は `[[amazon:search:検索キーワード|商品名]]`（tag付きのAmazon検索リンクになる。2026-12-13追加）。ASINが分かったら差し替える
 - `social/` … X投稿文（手動で予約投稿する運用）
 - `public/images/記事スラッグ/` … 記事用写真
-- `AUTOMATION.md` … 自動記事作成ルール / `scripts/build.mjs` … サイト生成 / `src/style.css` … デザイン
+- `AUTOMATION.md` … 自動記事作成ルール（商品紹介） / `AUTOMATION_TRENDS.md` … 旬の話題記事のルール（実体験・新商品の紹介なし、参考情報源を記事末に明記、医療・政治・事件は扱わない） / `scripts/build.mjs` … サイト生成 / `src/style.css` … デザイン
 
 ## 運営者の方針・好み
+- X投稿は、収益でX APIの料金（URL付き投稿1回0.2ドル）を賄えるようになるまで、毎月まとめて手動予約。旬の記事のX投稿文（social/）も次回の予約投稿に組み込む
 - サイト内・X投稿文とも**絵文字禁止**（安っぽく見えるため）
 - 実体験として書くのはメモ内容のみ。架空の口コミ・誇大表現・未確認の仕様や価格は書かない
 - 料金などの事実は調べて訂正する（例：日本通信SIMは月290円〜。メモの280円を訂正済み）
