@@ -51,14 +51,24 @@
   "appsPage": "https://toolbox.lucke.jp/apps",
   "apps": [
     {
-      "name": "NekoMap",
-      "desc": "地域猫のナワバリ・目撃情報・TNR記録を地図でみんなと共有できるアプリ。",
-      "url": "https://nekomap.lucke.jp",
+      "name": "HACCP管理システム",
+      "desc": "飲食店・菓子店・パン屋向けの衛生管理（HACCP）記録システム。温度・衛生チェック・製造記録をスマホで。SwitchBot温度計で冷蔵庫の温度を自動記録（スタンダード以上）。",
+      "url": "https://haccp.lucke.jp",
       "cats": [
-        "chiikineko",
-        "cat"
+        "baking"
       ],
-      "home": true
+      "home": true,
+      "price": "無料プランあり／有料 月980円〜"
+    },
+    {
+      "name": "FoodLabel Pro",
+      "desc": "レシピを登録するだけで、アレルゲン判定（特定原材料9品目・準ずるもの20品目）、栄養成分計算、食品表示ラベルの印刷までまとめて管理。",
+      "url": "https://foodlabel.lucke.jp",
+      "cats": [
+        "baking"
+      ],
+      "home": true,
+      "price": "無料プランあり／有料 月980円〜"
     },
     {
       "name": "たすけてグリーン",
@@ -67,6 +77,17 @@
       "cats": [
         "plants",
         "aquarium"
+      ],
+      "home": true,
+      "price": "Proプランあり"
+    },
+    {
+      "name": "NekoMap",
+      "desc": "地域猫のナワバリ・目撃情報・TNR記録を地図でみんなと共有できるアプリ。",
+      "url": "https://nekomap.lucke.jp",
+      "cats": [
+        "chiikineko",
+        "cat"
       ],
       "home": true
     },
@@ -79,24 +100,6 @@
         "life"
       ],
       "home": true
-    },
-    {
-      "name": "HACCP管理システム",
-      "desc": "飲食店・菓子店・パン屋向けの衛生管理（HACCP）記録システム。",
-      "url": "https://haccp.lucke.jp",
-      "cats": [
-        "baking"
-      ],
-      "home": false
-    },
-    {
-      "name": "FoodLabel Pro",
-      "desc": "レシピ登録から、アレルゲン判定・栄養成分計算・食品表示ラベルの印刷までまとめて管理。",
-      "url": "https://foodlabel.lucke.jp",
-      "cats": [
-        "baking"
-      ],
-      "home": false
     },
     {
       "name": "テイクアウト予約",

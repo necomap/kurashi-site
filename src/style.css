@@ -87,3 +87,4 @@ img{max-width:100%;height:auto}
 .app-name{display:block;font-weight:700}
 .app-desc{display:block;font-size:.88rem;color:var(--muted);margin-top:2px}
 .app-more{margin:6px 0 0;font-size:.85rem;text-align:right}
+.app-price{display:inline-block;margin-left:8px;padding:1px 8px;font-size:.72rem;font-weight:700;color:var(--green);background:var(--green-l);border:1px solid var(--green);border-radius:999px;vertical-align:middle}
